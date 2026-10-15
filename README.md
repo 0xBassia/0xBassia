@@ -11,7 +11,7 @@
 <br/>
 
 <a href="https://github.com/advisories?query=credit%3A0xBassia"><img src="https://img.shields.io/badge/Published%20CVEs-21-58a6ff?style=for-the-badge&labelColor=0d1117"/></a>
-<a href="https://github.com/0xBassia/security-research#advisories-without-a-cve"><img src="https://img.shields.io/badge/Advisories%20without%20CVE-4-388bfd?style=for-the-badge&labelColor=0d1117"/></a>
+<a href="https://github.com/0xBassia/security-research#advisories-without-a-cve"><img src="https://img.shields.io/badge/Advisories%20without%20CVE-5-388bfd?style=for-the-badge&labelColor=0d1117"/></a>
 <a href="https://github.com/advisories?query=credit%3A0xBassia"><img src="https://img.shields.io/badge/Highest%20Severity-10.0%20Critical-bd00ff?style=for-the-badge&labelColor=0d1117"/></a>
 <a href="https://github.com/0xBassia?tab=followers"><img src="https://img.shields.io/github/followers/0xBassia?style=for-the-badge&color=a5d6ff&labelColor=0d1117&label=Followers"/></a>
 
@@ -30,7 +30,7 @@
 [+] Specialties.: Source-code auditing, 0-day discovery, web exploitation
 [+] Bug classes.: Account takeover, RCE, SSRF, prototype pollution, SQLi, XSS, IDOR
 [+] Credits.....: 21 published CVEs (7 GitHub-reviewed + 14 WPScan)
-[+] Advisories..: 4 additional GHSA credits without CVE assignment
+[+] Advisories..: 5 further published advisories without a CVE
 [+] Peak........: CVE-2026-14560, CVSS 10.0
 [+] Ecosystems..: npm, Go, WordPress, Joomla
 [+] Status......: Reading code others trust, finding what they missed
@@ -74,7 +74,7 @@
 
 <sub>7 GitHub-reviewed CVEs (6 npm + 1 Go) credited via the <a href="https://github.com/advisories?query=credit%3A0xBassia">GitHub Advisory Database</a> &nbsp;·&nbsp; 14 WordPress CVEs disclosed through <a href="https://wpscan.com/vulnerability/043f449f-fc65-4218-83d2-7742e62f2af3">WPScan</a></sub>
 
-<sub>11 GitHub advisories credit me in total: the 7 above that carry a CVE, plus the 4 below that never had one assigned</sub>
+<sub>11 GitHub advisories credit me in total: the 7 above that carry a CVE, plus the 4 GitHub advisories below that never had one assigned</sub>
 
 </div>
 
@@ -82,14 +82,15 @@
 
 <div align="center">
 
-**4 published GitHub Security Advisories** &nbsp;·&nbsp; credited as reporter, no CVE assigned
+**5 published advisories** &nbsp;·&nbsp; credited as reporter, no CVE assigned
 
-<sub>These do not appear under <code>credit:0xBassia</code> because the global Advisory Database only indexes advisories that receive a CVE</sub>
+<sub>Four GitHub Security Advisories and one WPScan entry. The GitHub ones do not appear under <code>credit:0xBassia</code> because the global Advisory Database only indexes advisories that receive a CVE</sub>
 
 </div>
 
 | Advisory | Target | Severity | Vulnerability Class | Published |
 |:---|:---|:---|:---|:---|
+| [WPScan&nbsp;advisory](https://wpscan.com/vulnerability/6cdf4a3c-5200-4fbf-9d23-b067dd82fe3a) | `Advanced Posts Listing` (1.0.3 - 1.0.8) | 🟠&nbsp;Medium&nbsp;`5.3` | Unauthenticated post metadata disclosure via REST endpoint | 2026&#8209;10&#8209;15 |
 | [GHSA&#8209;mrf2&#8209;rxph&#8209;r28h](https://github.com/Kunena/Kunena-Forum/security/advisories/GHSA-mrf2-rxph-r28h) | `Kunena Forum` (<= 7.0.4) | 🔴&nbsp;High&nbsp;`8.2` | Unauthenticated attachment privacy modification, missing CSRF and authorization | 2026&#8209;05&#8209;18 |
 | [GHSA&#8209;wfph&#8209;gf24&#8209;pjqg](https://github.com/Kunena/Kunena-Forum/security/advisories/GHSA-wfph-gf24-pjqg) | `Kunena Forum` (<= 7.0.4) | 🟠&nbsp;Medium&nbsp;`4.3` | Missing CSRF token check on the topic rating endpoint | 2026&#8209;05&#8209;18 |
 | [GHSA&#8209;px35&#8209;hwj4&#8209;wqrh](https://github.com/Kunena/Kunena-Forum/security/advisories/GHSA-px35-hwj4-wqrh) | `Kunena Forum` (<= 7.0.4) | 🟢&nbsp;Low&nbsp;`3.5` | Arbitrary-user avatar overwrite via missing CSRF check | 2026&#8209;05&#8209;18 |
@@ -148,7 +149,7 @@
 
 <div align="center">
 
-**Research:** &nbsp; 🛡️ 21 published CVEs &nbsp;·&nbsp; 📜 4 GHSA advisory credits &nbsp;·&nbsp; 🎯 peak 10.0 Critical
+**Research:** &nbsp; 🛡️ 21 published CVEs &nbsp;·&nbsp; 📜 5 advisories without a CVE &nbsp;·&nbsp; 🎯 peak 10.0 Critical
 
 **GitHub:** &nbsp; 🦈 Pull Shark ×2 &nbsp;·&nbsp; ⚡ Quickdraw &nbsp;·&nbsp; 👥 Pair Extraordinaire &nbsp;·&nbsp; 🧊 Arctic Code Vault
 
