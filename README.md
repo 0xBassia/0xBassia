@@ -32,7 +32,8 @@
 [+] Credits.....: 24 published CVEs (9 via GitHub + 15 via WPScan)
 [+] Advisories..: 4 further published advisories without a CVE
 [+] Peak........: CVE-2026-14560, CVSS 10.0
-[+] Ecosystems..: npm, Go, WordPress, Joomla
+[+] OWASP.......: Named author, OWASP Web Security Testing Guide
+[+] Ecosystems..: npm, Go, Python, WordPress, Joomla
 [+] Status......: Reading code others trust, finding what they missed
 ```
 
@@ -49,27 +50,27 @@
 | [CVE&#8209;2026&#8209;14560](https://wpscan.com/vulnerability/aba51906-91dc-4e75-ad44-373fe128deee) | `Teddy Bear Customize Addon` (<= 1.0.5) | 🟣&nbsp;Critical&nbsp;`10.0` | Unauthenticated arbitrary file upload to RCE | 2026&#8209;09&#8209;09 |
 | [CVE&#8209;2026&#8209;14559](https://wpscan.com/vulnerability/90cbbed5-9662-4405-88b8-bd55854dccdf) | `Teddy Bear Customize Addon` (<= 1.0.5) | 🟣&nbsp;Critical&nbsp;`9.8` | Unauthenticated account takeover, password never verified | 2026&#8209;09&#8209;09 |
 | [CVE&#8209;2026&#8209;14561](https://wpscan.com/vulnerability/4025601f-ed33-4772-b716-a9979830e10d) | `Authora - Easy Login with Mobile Number` (< 1.7.7) | 🟣&nbsp;Critical&nbsp;`9.8` | Unauthenticated account takeover via OTP disclosure | 2026&#8209;07&#8209;20 |
+| [CVE&#8209;2026&#8209;14563](https://wpscan.com/vulnerability/7c7ad196-dff3-485f-9a50-8705bd796fb3) | `Advanced Customized Prompts` (<= 1.0.1) | 🟣&nbsp;Critical&nbsp;`9.8` | Unauthenticated account takeover, password never verified | 2026&#8209;09&#8209;09 |
 | [CVE&#8209;2026&#8209;104971](https://github.com/makeplane/plane/security/advisories/GHSA-p57q-8hh8-7fc7) | `makeplane/plane` (<= 1.3.1) | 🔴&nbsp;High&nbsp;`8.5` | Cross-workspace IDOR plus missing authorization on asset endpoints | 2026&#8209;09&#8209;28 |
 | [CVE&#8209;2026&#8209;46510](https://github.com/advisories/GHSA-m2hg-wjq3-28wq) | `form-data-objectizer` | 🔴&nbsp;High&nbsp;`8.2` | Prototype pollution via bracket-notation form keys | 2026&#8209;05&#8209;18 |
 | [CVE&#8209;2026&#8209;45325](https://github.com/advisories/GHSA-cmxg-94mg-jq94) | `@tmlmobilidade/utils` | 🔴&nbsp;High&nbsp;`8.2` | Prototype pollution in `setValueAtPath` | 2026&#8209;05&#8209;18 |
 | [CVE&#8209;2026&#8209;45302](https://github.com/advisories/GHSA-xp7r-j8r6-j9h3) | `parse-nested-form-data` | 🔴&nbsp;High&nbsp;`8.2` | Prototype pollution via `__proto__` in form fields | 2026&#8209;05&#8209;18 |
 | [CVE&#8209;2026&#8209;46509](https://github.com/advisories/GHSA-x7q7-fchv-8h2j) | `@ranfdev/deepobj` | 🔴&nbsp;High&nbsp;`8.2` | Prototype pollution | 2026&#8209;05&#8209;14 |
 | [CVE&#8209;2026&#8209;44483](https://github.com/advisories/GHSA-c567-44rc-m5hq) | `@rvf/set-get` | 🔴&nbsp;High&nbsp;`8.2` | Prototype pollution reachable via `@rvf/core` preprocessFormData | 2026&#8209;05&#8209;11 |
-| [CVE&#8209;2026&#8209;14565](https://wpscan.com/vulnerability/613e5421-9da5-408a-b35d-b0def567e8db) | `Advanced Customized Prompts` (<= 1.0.1) | 🔴&nbsp;High&nbsp;`8.0` | Subscriber+ stored XSS via product popup configuration | 2026&#8209;09&#8209;09 |
 | [CVE&#8209;2026&#8209;12516](https://wpscan.com/vulnerability/2ac80164-03b7-4966-b022-833b4194de80) | `Fediverse Embeds` (< 1.5.8) | 🔴&nbsp;High&nbsp;`7.5` | Unauthenticated SSRF via media proxy, full read + open proxy | 2026&#8209;06&#8209;18 |
 | [CVE&#8209;2026&#8209;17533](https://wpscan.com/vulnerability/13b57cdc-d954-4db6-94c2-53ad04ab0d34) | `All-in-One WP Migration and Backup` (< 7.108) | 🔴&nbsp;High&nbsp;`7.2` | Network-wide PHP code execution from a multisite subsite admin | 2026&#8209;08&#8209;14 |
 | [CVE&#8209;2026&#8209;111948](https://wpscan.com/vulnerability/c47a205d-3413-4835-a852-05ea8609802a) | `Profile Builder` (< 4.0.1) | 🔴&nbsp;High&nbsp;`7.1` | Reflected XSS against administrators via unescaped page URL | 2026&#8209;10&#8209;19 |
-| [CVE&#8209;2026&#8209;9815](https://wpscan.com/vulnerability/043f449f-fc65-4218-83d2-7742e62f2af3) | `MagicForm` (<= 0.1.3) | 🔴&nbsp;High | Unauthenticated arbitrary file upload to RCE | 2026&#8209;05&#8209;28 |
-| [CVE&#8209;2026&#8209;9067](https://wpscan.com/vulnerability/7fac98eb-f82c-4705-a956-aba650945826) | `Schema & Structured Data for WP & AMP` (< 1.60) | 🔴&nbsp;High | Unauthenticated arbitrary media upload | 2026&#8209;05&#8209;20 |
+| [CVE&#8209;2026&#8209;47378](https://github.com/advisories/GHSA-4w6r-5c2j-qf5f) | `nocodb` | 🟠&nbsp;Medium&nbsp;`6.9` | Hidden column exposure in public shared views | 2026&#8209;06&#8209;05 |
 | [CVE&#8209;2026&#8209;91024](https://wpscan.com/vulnerability/a5472152-0b96-4fc6-af90-2f1b01811237) | `Booking Manager` (< 2.1.21) | 🟠&nbsp;Medium&nbsp;`6.8` | Author+ SQL injection via imported iCalendar feed UID | 2026&#8209;09&#8209;21 |
-| [CVE&#8209;2026&#8209;91074](https://wpscan.com/vulnerability/e33c7673-2e31-4f0f-9e29-c65a6b4944a5) | `BSK PDF Manager` (<= 3.8.1) | 🟠&nbsp;Medium&nbsp;`6.8` | Contributor+ SQL injection exposing admin password hashes | 2026&#8209;10&#8209;07 |
+| [CVE&#8209;2026&#8209;91074](https://wpscan.com/vulnerability/e33c7673-2e31-4f0f-9e29-c65a6b4944a5) | `BSK PDF Manager` (< 3.8.2) | 🟠&nbsp;Medium&nbsp;`6.8` | Contributor+ SQL injection exposing admin password hashes | 2026&#8209;10&#8209;14 |
+| [CVE&#8209;2026&#8209;14565](https://wpscan.com/vulnerability/613e5421-9da5-408a-b35d-b0def567e8db) | `Advanced Customized Prompts` (<= 1.0.1) | 🟠&nbsp;Medium&nbsp;`5.4` | Subscriber+ stored XSS via product popup configuration | 2026&#8209;09&#8209;09 |
 | [CVE&#8209;2026&#8209;12517](https://wpscan.com/vulnerability/460a996f-e27d-47e8-9d68-9e6be93100c0) | `Fediverse Embeds` (< 1.5.8) | 🟠&nbsp;Medium&nbsp;`5.3` | Unauthenticated SSRF via site-info endpoint | 2026&#8209;06&#8209;18 |
 | [CVE&#8209;2026&#8209;14562](https://wpscan.com/vulnerability/890f55f9-0bd0-4816-a666-a735b41ce5c7) | `Teddy Bear Customize Addon` (<= 1.0.5) | 🟠&nbsp;Medium&nbsp;`5.3` | Unauthenticated order and attachment data disclosure | 2026&#8209;09&#8209;09 |
-| [CVE&#8209;2026&#8209;47378](https://github.com/advisories/GHSA-4w6r-5c2j-qf5f) | `nocodb` | 🟠&nbsp;Medium | Hidden column exposure in public shared views | 2026&#8209;06&#8209;05 |
-| [CVE&#8209;2026&#8209;55671](https://github.com/advisories/GHSA-29jh-8cfq-rr8x) | `zitadel/zitadel` (Go) | 🟢&nbsp;Low | SSRF and denylist bypass in outgoing HTTP components | 2026&#8209;06&#8209;18 |
+| [CVE&#8209;2026&#8209;14566](https://wpscan.com/vulnerability/01094477-a9ad-41d9-9acd-f6ed37e6e605) | `Advanced Customized Prompts` (<= 1.0.1) | 🟠&nbsp;Medium&nbsp;`4.3` | Subscriber+ WooCommerce order metadata tampering (IDOR) | 2026&#8209;09&#8209;09 |
 | [CVE&#8209;2026&#8209;105682](https://github.com/advisories/GHSA-354h-gmhv-mr9c) | `TryGhost/Ghost` (< 6.27.0) | 🟢&nbsp;Low&nbsp;`2.7` | SSRF in the webhook trigger | 2026&#8209;08&#8209;11 |
-| [CVE&#8209;2026&#8209;14563](https://wpscan.com/vulnerability/7c7ad196-dff3-485f-9a50-8705bd796fb3) | `Advanced Customized Prompts` (<= 1.0.1) | ⚪&nbsp;Unrated | Unauthenticated account takeover, password never verified | 2026&#8209;09&#8209;09 |
-| [CVE&#8209;2026&#8209;14566](https://wpscan.com/vulnerability/01094477-a9ad-41d9-9acd-f6ed37e6e605) | `Advanced Customized Prompts` (<= 1.0.1) | ⚪&nbsp;Unrated | Subscriber+ WooCommerce order metadata tampering (IDOR) | 2026&#8209;09&#8209;09 |
+| [CVE&#8209;2026&#8209;55671](https://github.com/advisories/GHSA-29jh-8cfq-rr8x) | `zitadel/zitadel` (Go) | 🟢&nbsp;Low&nbsp;`2.3` | SSRF and denylist bypass in outgoing HTTP components | 2026&#8209;06&#8209;18 |
+| [CVE&#8209;2026&#8209;9815](https://wpscan.com/vulnerability/043f449f-fc65-4218-83d2-7742e62f2af3) | `MagicForm` (<= 0.1.3) | ⚪&nbsp;Unrated | Unauthenticated arbitrary file upload to RCE | 2026&#8209;05&#8209;28 |
+| [CVE&#8209;2026&#8209;9067](https://wpscan.com/vulnerability/7fac98eb-f82c-4705-a956-aba650945826) | `Schema & Structured Data for WP & AMP` (< 1.60) | ⚪&nbsp;Unrated | Unauthenticated arbitrary media upload | 2026&#8209;05&#8209;20 |
 
 <div align="center">
 
@@ -140,7 +141,7 @@
 <div align="center">
 
 <a href="https://github.com/0xBassia"><img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=0xBassia&theme=tokyonight"/></a>
-<a href="https://github.com/0xBassia"><img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=0xBassia&theme=tokyonight&utcOffset=1"/></a>
+<a href="https://github.com/0xBassia"><img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=0xBassia&theme=tokyonight&utcOffset=3"/></a>
 
 <a href="https://github.com/0xBassia"><img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=0xBassia&theme=tokyonight"/></a>
 <a href="https://github.com/0xBassia"><img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=0xBassia&theme=tokyonight"/></a>
@@ -151,9 +152,9 @@
 
 <div align="center">
 
-**Research:** &nbsp; 🛡️ 24 published CVEs &nbsp;·&nbsp; 📜 4 advisories without a CVE &nbsp;·&nbsp; 🎯 peak 10.0 Critical
+**Research:** &nbsp; 🛡️ 24 published CVEs &nbsp;·&nbsp; 📜 4 advisories without a CVE &nbsp;·&nbsp; 🎯 peak 10.0 Critical &nbsp;·&nbsp; 📖 <a href="https://wstg.owasp.org/latest/1-About/">OWASP WSTG author</a>
 
-**GitHub:** &nbsp; 🦈 Pull Shark ×2 &nbsp;·&nbsp; ⚡ Quickdraw &nbsp;·&nbsp; 👥 Pair Extraordinaire &nbsp;·&nbsp; 🧊 Arctic Code Vault
+**GitHub:** &nbsp; 🦈 Pull Shark ×3 &nbsp;·&nbsp; ⚡ Quickdraw &nbsp;·&nbsp; 🤠 YOLO &nbsp;·&nbsp; 👥 Pair Extraordinaire &nbsp;·&nbsp; 🧊 Arctic Code Vault
 
 </div>
 
@@ -162,7 +163,6 @@
 <div align="center">
 
 <a href="mailto:0xbassia@gmail.com"><img src="https://img.shields.io/badge/Email-0xbassia@gmail.com-58a6ff?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117"/></a>
-<a href="https://github.com/0xBassia"><img src="https://img.shields.io/badge/GitHub-0xBassia-388bfd?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117"/></a>
 
 <sub><code>root@0xbassia:~# echo "Hack the planet, responsibly."</code> <code>█</code></sub>
 
