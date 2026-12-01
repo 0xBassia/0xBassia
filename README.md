@@ -76,6 +76,8 @@
 
 <sub>🟣 Critical &nbsp;·&nbsp; 🔴 High &nbsp;·&nbsp; 🟠 Medium &nbsp;·&nbsp; 🟢 Low &nbsp;·&nbsp; ⚪ Unrated, no CVSS published by the advisory source</sub>
 
+<sub>Scores are CVSS 3.1, except nocodb (6.9) and zitadel (2.3), which are CVSS 4.0 because that is the only version those advisories publish</sub>
+
 <sub>9 CVEs assigned by GitHub as CNA, 8 of them indexed in the <a href="https://github.com/advisories?query=credit%3A0xBassia">GitHub Advisory Database</a> &nbsp;·&nbsp; 15 WordPress CVEs disclosed through <a href="https://wpscan.com/vulnerability/043f449f-fc65-4218-83d2-7742e62f2af3">WPScan</a></sub>
 
 <sub>12 GitHub advisories credit me in total: the 9 above that carry a CVE, plus the 3 GitHub advisories below that never had one assigned</sub>
@@ -94,7 +96,7 @@
 
 | Advisory | Target | Severity | Vulnerability Class | Published |
 |:---|:---|:---|:---|:---|
-| [WPScan&nbsp;advisory](https://wpscan.com/vulnerability/6cdf4a3c-5200-4fbf-9d23-b067dd82fe3a) | `Advanced Posts Listing` (1.0.3 - 1.0.8) | 🟠&nbsp;Medium&nbsp;`5.3` | Unauthenticated post metadata disclosure via REST endpoint | 2026&#8209;10&#8209;15 |
+| [WPScan&nbsp;advisory](https://wpscan.com/vulnerability/6cdf4a3c-5200-4fbf-9d23-b067dd82fe3a) | `Advanced Posts Listing` (1.0.3 - 1.0.8) | 🟠&nbsp;Medium&nbsp;`5.3` | Unauthenticated post metadata disclosure via REST endpoint | 2026&#8209;10&#8209;22 |
 | [GHSA&#8209;mrf2&#8209;rxph&#8209;r28h](https://github.com/Kunena/Kunena-Forum/security/advisories/GHSA-mrf2-rxph-r28h) | `Kunena Forum` (<= 7.0.4) | 🔴&nbsp;High&nbsp;`8.2` | Unauthenticated attachment privacy modification, missing CSRF and authorization | 2026&#8209;05&#8209;18 |
 | [GHSA&#8209;wfph&#8209;gf24&#8209;pjqg](https://github.com/Kunena/Kunena-Forum/security/advisories/GHSA-wfph-gf24-pjqg) | `Kunena Forum` (<= 7.0.4) | 🟠&nbsp;Medium&nbsp;`4.3` | Missing CSRF token check on the topic rating endpoint | 2026&#8209;05&#8209;18 |
 | [GHSA&#8209;px35&#8209;hwj4&#8209;wqrh](https://github.com/Kunena/Kunena-Forum/security/advisories/GHSA-px35-hwj4-wqrh) | `Kunena Forum` (<= 7.0.4) | 🟢&nbsp;Low&nbsp;`3.5` | Arbitrary-user avatar overwrite via missing CSRF check | 2026&#8209;05&#8209;18 |
