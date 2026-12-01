@@ -10,8 +10,8 @@
 
 <br/>
 
-<a href="https://github.com/advisories?query=credit%3A0xBassia"><img src="https://img.shields.io/badge/Published%20CVEs-22-58a6ff?style=for-the-badge&labelColor=0d1117"/></a>
-<a href="https://github.com/0xBassia/security-research#advisories-without-a-cve"><img src="https://img.shields.io/badge/Advisories%20without%20CVE-5-388bfd?style=for-the-badge&labelColor=0d1117"/></a>
+<a href="https://github.com/advisories?query=credit%3A0xBassia"><img src="https://img.shields.io/badge/Published%20CVEs-24-58a6ff?style=for-the-badge&labelColor=0d1117"/></a>
+<a href="https://github.com/0xBassia/security-research#advisories-without-a-cve"><img src="https://img.shields.io/badge/Advisories%20without%20CVE-4-388bfd?style=for-the-badge&labelColor=0d1117"/></a>
 <a href="https://github.com/advisories?query=credit%3A0xBassia"><img src="https://img.shields.io/badge/Highest%20Severity-10.0%20Critical-bd00ff?style=for-the-badge&labelColor=0d1117"/></a>
 <a href="https://github.com/0xBassia?tab=followers"><img src="https://img.shields.io/github/followers/0xBassia?style=for-the-badge&color=a5d6ff&labelColor=0d1117&label=Followers"/></a>
 
@@ -29,8 +29,8 @@
 [+] Role........: Security Researcher / Vulnerability Hunter
 [+] Specialties.: Source-code auditing, 0-day discovery, web exploitation
 [+] Bug classes.: Account takeover, RCE, SSRF, prototype pollution, SQLi, XSS, IDOR
-[+] Credits.....: 22 published CVEs (7 GitHub-reviewed + 15 WPScan)
-[+] Advisories..: 5 further published advisories without a CVE
+[+] Credits.....: 24 published CVEs (9 via GitHub + 15 via WPScan)
+[+] Advisories..: 4 further published advisories without a CVE
 [+] Peak........: CVE-2026-14560, CVSS 10.0
 [+] Ecosystems..: npm, Go, WordPress, Joomla
 [+] Status......: Reading code others trust, finding what they missed
@@ -40,7 +40,7 @@
 
 <div align="center">
 
-**22 published CVEs** &nbsp;·&nbsp; peak severity **10.0 Critical** &nbsp;·&nbsp; npm, Go & WordPress &nbsp;·&nbsp; sorted by CVSS
+**24 published CVEs** &nbsp;·&nbsp; peak severity **10.0 Critical** &nbsp;·&nbsp; npm, Go, Python & WordPress &nbsp;·&nbsp; sorted by CVSS
 
 </div>
 
@@ -49,6 +49,7 @@
 | [CVE&#8209;2026&#8209;14560](https://wpscan.com/vulnerability/aba51906-91dc-4e75-ad44-373fe128deee) | `Teddy Bear Customize Addon` (<= 1.0.5) | 🟣&nbsp;Critical&nbsp;`10.0` | Unauthenticated arbitrary file upload to RCE | 2026&#8209;09&#8209;09 |
 | [CVE&#8209;2026&#8209;14559](https://wpscan.com/vulnerability/90cbbed5-9662-4405-88b8-bd55854dccdf) | `Teddy Bear Customize Addon` (<= 1.0.5) | 🟣&nbsp;Critical&nbsp;`9.8` | Unauthenticated account takeover, password never verified | 2026&#8209;09&#8209;09 |
 | [CVE&#8209;2026&#8209;14561](https://wpscan.com/vulnerability/4025601f-ed33-4772-b716-a9979830e10d) | `Authora - Easy Login with Mobile Number` (< 1.7.7) | 🟣&nbsp;Critical&nbsp;`9.8` | Unauthenticated account takeover via OTP disclosure | 2026&#8209;07&#8209;20 |
+| [CVE&#8209;2026&#8209;104971](https://github.com/makeplane/plane/security/advisories/GHSA-p57q-8hh8-7fc7) | `makeplane/plane` (<= 1.3.1) | 🔴&nbsp;High&nbsp;`8.5` | Cross-workspace IDOR plus missing authorization on asset endpoints | 2026&#8209;09&#8209;28 |
 | [CVE&#8209;2026&#8209;46510](https://github.com/advisories/GHSA-m2hg-wjq3-28wq) | `form-data-objectizer` | 🔴&nbsp;High&nbsp;`8.2` | Prototype pollution via bracket-notation form keys | 2026&#8209;05&#8209;18 |
 | [CVE&#8209;2026&#8209;45325](https://github.com/advisories/GHSA-cmxg-94mg-jq94) | `@tmlmobilidade/utils` | 🔴&nbsp;High&nbsp;`8.2` | Prototype pollution in `setValueAtPath` | 2026&#8209;05&#8209;18 |
 | [CVE&#8209;2026&#8209;45302](https://github.com/advisories/GHSA-xp7r-j8r6-j9h3) | `parse-nested-form-data` | 🔴&nbsp;High&nbsp;`8.2` | Prototype pollution via `__proto__` in form fields | 2026&#8209;05&#8209;18 |
@@ -66,6 +67,7 @@
 | [CVE&#8209;2026&#8209;14562](https://wpscan.com/vulnerability/890f55f9-0bd0-4816-a666-a735b41ce5c7) | `Teddy Bear Customize Addon` (<= 1.0.5) | 🟠&nbsp;Medium&nbsp;`5.3` | Unauthenticated order and attachment data disclosure | 2026&#8209;09&#8209;09 |
 | [CVE&#8209;2026&#8209;47378](https://github.com/advisories/GHSA-4w6r-5c2j-qf5f) | `nocodb` | 🟠&nbsp;Medium | Hidden column exposure in public shared views | 2026&#8209;06&#8209;05 |
 | [CVE&#8209;2026&#8209;55671](https://github.com/advisories/GHSA-29jh-8cfq-rr8x) | `zitadel/zitadel` (Go) | 🟢&nbsp;Low | SSRF and denylist bypass in outgoing HTTP components | 2026&#8209;06&#8209;18 |
+| [CVE&#8209;2026&#8209;105682](https://github.com/advisories/GHSA-354h-gmhv-mr9c) | `TryGhost/Ghost` (< 6.27.0) | 🟢&nbsp;Low&nbsp;`2.7` | SSRF in the webhook trigger | 2026&#8209;08&#8209;11 |
 | [CVE&#8209;2026&#8209;14563](https://wpscan.com/vulnerability/7c7ad196-dff3-485f-9a50-8705bd796fb3) | `Advanced Customized Prompts` (<= 1.0.1) | ⚪&nbsp;Unrated | Unauthenticated account takeover, password never verified | 2026&#8209;09&#8209;09 |
 | [CVE&#8209;2026&#8209;14566](https://wpscan.com/vulnerability/01094477-a9ad-41d9-9acd-f6ed37e6e605) | `Advanced Customized Prompts` (<= 1.0.1) | ⚪&nbsp;Unrated | Subscriber+ WooCommerce order metadata tampering (IDOR) | 2026&#8209;09&#8209;09 |
 
@@ -73,9 +75,9 @@
 
 <sub>🟣 Critical &nbsp;·&nbsp; 🔴 High &nbsp;·&nbsp; 🟠 Medium &nbsp;·&nbsp; 🟢 Low &nbsp;·&nbsp; ⚪ Unrated, no CVSS published by the advisory source</sub>
 
-<sub>7 GitHub-reviewed CVEs (6 npm + 1 Go) credited via the <a href="https://github.com/advisories?query=credit%3A0xBassia">GitHub Advisory Database</a> &nbsp;·&nbsp; 15 WordPress CVEs disclosed through <a href="https://wpscan.com/vulnerability/043f449f-fc65-4218-83d2-7742e62f2af3">WPScan</a></sub>
+<sub>9 CVEs assigned by GitHub as CNA, 8 of them indexed in the <a href="https://github.com/advisories?query=credit%3A0xBassia">GitHub Advisory Database</a> &nbsp;·&nbsp; 15 WordPress CVEs disclosed through <a href="https://wpscan.com/vulnerability/043f449f-fc65-4218-83d2-7742e62f2af3">WPScan</a></sub>
 
-<sub>11 GitHub advisories credit me in total: the 7 above that carry a CVE, plus the 4 GitHub advisories below that never had one assigned</sub>
+<sub>12 GitHub advisories credit me in total: the 9 above that carry a CVE, plus the 3 GitHub advisories below that never had one assigned</sub>
 
 </div>
 
@@ -83,9 +85,9 @@
 
 <div align="center">
 
-**5 published advisories** &nbsp;·&nbsp; credited as reporter, no CVE assigned
+**4 published advisories** &nbsp;·&nbsp; credited as reporter, no CVE assigned
 
-<sub>Four GitHub Security Advisories and one WPScan entry. The GitHub ones do not appear under <code>credit:0xBassia</code> because the global Advisory Database only indexes advisories that receive a CVE</sub>
+<sub>Three GitHub Security Advisories and one WPScan entry. The GitHub ones do not appear under <code>credit:0xBassia</code> because the global Advisory Database only indexes advisories that receive a CVE</sub>
 
 </div>
 
@@ -95,7 +97,6 @@
 | [GHSA&#8209;mrf2&#8209;rxph&#8209;r28h](https://github.com/Kunena/Kunena-Forum/security/advisories/GHSA-mrf2-rxph-r28h) | `Kunena Forum` (<= 7.0.4) | 🔴&nbsp;High&nbsp;`8.2` | Unauthenticated attachment privacy modification, missing CSRF and authorization | 2026&#8209;05&#8209;18 |
 | [GHSA&#8209;wfph&#8209;gf24&#8209;pjqg](https://github.com/Kunena/Kunena-Forum/security/advisories/GHSA-wfph-gf24-pjqg) | `Kunena Forum` (<= 7.0.4) | 🟠&nbsp;Medium&nbsp;`4.3` | Missing CSRF token check on the topic rating endpoint | 2026&#8209;05&#8209;18 |
 | [GHSA&#8209;px35&#8209;hwj4&#8209;wqrh](https://github.com/Kunena/Kunena-Forum/security/advisories/GHSA-px35-hwj4-wqrh) | `Kunena Forum` (<= 7.0.4) | 🟢&nbsp;Low&nbsp;`3.5` | Arbitrary-user avatar overwrite via missing CSRF check | 2026&#8209;05&#8209;18 |
-| [GHSA&#8209;354h&#8209;gmhv&#8209;mr9c](https://github.com/TryGhost/Ghost/security/advisories/GHSA-354h-gmhv-mr9c) | `TryGhost/Ghost` (< 6.27.0) | 🟢&nbsp;Low&nbsp;`2.7` | SSRF in webhook trigger (CWE-918) | 2026&#8209;08&#8209;11 |
 
 ## `> arsenal --list`
 
@@ -150,7 +151,7 @@
 
 <div align="center">
 
-**Research:** &nbsp; 🛡️ 22 published CVEs &nbsp;·&nbsp; 📜 5 advisories without a CVE &nbsp;·&nbsp; 🎯 peak 10.0 Critical
+**Research:** &nbsp; 🛡️ 24 published CVEs &nbsp;·&nbsp; 📜 4 advisories without a CVE &nbsp;·&nbsp; 🎯 peak 10.0 Critical
 
 **GitHub:** &nbsp; 🦈 Pull Shark ×2 &nbsp;·&nbsp; ⚡ Quickdraw &nbsp;·&nbsp; 👥 Pair Extraordinaire &nbsp;·&nbsp; 🧊 Arctic Code Vault
 
